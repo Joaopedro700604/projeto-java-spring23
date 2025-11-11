@@ -1,0 +1,11 @@
+package com.example.sistema.financeiro.Repositorys;
+
+import com.example.sistema.financeiro.Model.Usuarios.Seguranca.Login_Pessoa;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
+
+public interface LoginRepository extends JpaRepository<Login_Pessoa, Long>, PagingAndSortingRepository<Login_Pessoa, Long> {
+
+    Login_Pessoa findByEmail(String email);
+
+}
